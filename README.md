@@ -120,8 +120,8 @@ See [DISCLAIMER.md](DISCLAIMER.md) for important usage notices and limitations.
 ## Contact
 
 For questions or contributions:
-- **Phone**: +91 9491149955
-- **Email**: gbindra21@gmail.com
+- **Phone**: +91 9491149955 , 9392597727
+- **Email**: gbindra21@gmail.com , srimokshithinturi@gmail.com
 
 ## Contributing
 

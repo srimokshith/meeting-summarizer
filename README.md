@@ -1,6 +1,6 @@
 # AI Meeting Summarizer
 
-AI meeting summarization notebook: transcribes audio via Whisper, cleans text, summarizes with BART/T5. Includes audio tools, ROUGE metrics, upload interface, multi-language support, GPU acceleration, key point extraction..
+AI meeting summarization notebook: transcribes audio via Whisper, cleans text, summarizes with BART/T5. Includes audio tools, ROUGE metrics, upload interface, multi-language support, GPU acceleration, key point extraction.
 
 ## Features
 
